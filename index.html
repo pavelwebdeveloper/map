@@ -39,9 +39,15 @@
       <div id="viewDiv"></div>
       -->
 
-      <arcgis-map basemap="arcgis/topographic" zoom="12" center="6.769, 43.426">
+      <arcgis-map 
+        basemap="arcgis/topographic" 
+        zoom="12" 
+        center="6.769, 43.426">
         <arcgis-zoom slot="top-left"></arcgis-zoom>
-        <arcgis-basemap-toggle slot="bottom-right" next-basemap="topo"></arcgis-basemap-toggle>
+        <arcgis-basemap-toggle 
+          slot="bottom-right" 
+          next-basemap="topo"
+        ></arcgis-basemap-toggle>
         <div id="my-custom-ui-content" slot="bottom-right"></div>
       </arcgis-map>
 
