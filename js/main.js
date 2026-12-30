@@ -7,9 +7,6 @@ import { MarkerManager } from "./MarkerManager.js";
 // Get the ArcGIS Map component from the DOM
 const arcgisMap = document.querySelector("arcgis-map");
 
-// initiating a GraphicsLayer object and asigning it to a constant
-const graphicsLayer = new GraphicsLayer();
-
 // Wait until the component's internal MapView is ready
 await arcgisMap.viewOnReady();
 
