@@ -1,5 +1,5 @@
 
-import Graphic from "https://js.arcgis.com/4.34/@arcgis/core/Graphic.js";
+const Graphic = await $arcgis.import("@arcgis/core/Graphic.js");
 
 export class Marker {
 

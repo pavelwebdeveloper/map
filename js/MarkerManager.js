@@ -16,14 +16,14 @@ export class MarkerManager {
     }
 
     // function to filter, if necessary, and to add markers to the map
-    async addMarkersToMap(selectedMarkersType = "all"){
+    addMarkersToMap(selectedMarkersType = "all"){
 
         // moving 
         let filteredMarkers = this.markers;
         //let filteredMarkers = [];
 
         // filtering markers if necessary according to a needed marker type
-        if(selectedMarkersType != "all"){
+        if(selectedMarkersType !== "all"){
             filteredMarkers = this.markers.filter(m => {
                 return m.placeOfInterestType == selectedMarkersType;
             })
